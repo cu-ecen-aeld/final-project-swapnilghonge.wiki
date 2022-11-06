@@ -42,7 +42,7 @@ N/A
 * Building client image on buildroot for client.
 * PWM Motor Interfacing with the client device.
 
-Team Members
+# Team Members
 1. Swapnil Ghonge (Embedded Software Developer)
 2. Sricharan Kidambi (Embedded Software Developer)
 
