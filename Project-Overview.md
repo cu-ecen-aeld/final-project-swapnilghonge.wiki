@@ -15,7 +15,7 @@ We will use buildroot as a target build system, for both client and server board
 1. [Libgiod](https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git)
 2. [I2C_Example](https://github.com/shenki/linux-i2c-example/blob/master/i2c_example.c)
 3. [Client_I2C_Kernel](https://docs.kernel.org/i2c/writing-clients.html)
-4 [I2C_Linux](https://www.ti.com/tool/LM75SW-LINUX](https://www.ti.com/tool/LM75SW-LINUX))
+4. [I2C_Linux](https://www.ti.com/tool/LM75SW-LINUX](https://www.ti.com/tool/LM75SW-LINUX))
 
 # New Content
 1. Socket Programming between 2 raspberry PI boards.
@@ -31,16 +31,16 @@ N/A
 
 # Group Overview
 **Swapnil Ghonge**
-Interfacing Humidity Sensor with Server Board.
-Implement Socket Server Programming
-Building Image on buildroot for Server
-LCD GPIO interfacing with client device.
+* Interfacing Humidity Sensor with Server Board.
+* Implement Socket Server Programming
+* Building Image on buildroot for Server
+* LCD GPIO interfacing with client device.
 
 **Sricharan Kidambi**
-Interfacing Temperature Sensor with Server Board.
-Implement Socket Client Programming
-Building client image on buildroot for client.
-PWM Motor Interfacing with the client device.
+* Interfacing Temperature Sensor with Server Board
+* Implement Socket Client Programming
+* Building client image on buildroot for client.
+* PWM Motor Interfacing with the client device.
 
 Team Members
 1. Swapnil Ghonge (Embedded Software Developer)
