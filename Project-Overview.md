@@ -50,3 +50,4 @@ N/A
 2. Sricharan Kidambi (Embedded Software Developer)
 
 # Schedule Page
+Click [here](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/wiki/Project-Schedule) to view detailed schedule page
