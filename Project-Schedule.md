@@ -18,12 +18,12 @@ Please use these status icons for the status column:
 
 Target Milestone | Status | Owner | Issue Link
 -- | -- | -- | --
-Sprint 1 | ✔️ | Bala | Yocto Environment setup for Server
-Sprint 1 | ✔️ | Shreyan | Yocto Environment setup for Client
-Sprint 2 | ✔️ | Bala | MPU6050 Sensor Integration
-Sprint 2 | ✔️ | Shreyan | Interfacing BMP280 sensor
-Sprint 3 | ✔️ | Bala | Server Integration
-Sprint 3 | ✔️ | Shreyan | Full Socket Commnuication
+Sprint 1 |  | Swapnil | [Buildroot implementation for the server model](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/1) 
+Sprint 1 |  | Sricharan| [Buildroot implementation for the client model](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/2)
+Sprint 2 |  | Swapnil | [Socket server and Serial one wire interfacing of Humidity sensor and device driver](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/3)
+Sprint 2 |  | Sricharan| [Socket client and I2C interfacing of Temperature sensor and device driver](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/4)
+Sprint 3 |  | Swapnil | [LCD interfacing and testing ](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/5)
+Sprint 3 |  | Sricharan| [Motor PWM interfacing and testing](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/6)
 
 <!--EndFragment-->
 </body>
@@ -33,10 +33,3 @@ Sprint 3 | ✔️ | Shreyan | Full Socket Commnuication
 
 
 
-Target Milestone	Status	Owner	Issue Link
-Sprint 1	✔️	Bala	[Yocto Environment setup for Server](https://github.com/cu-ecen-aeld/final-project-bala9248/issues/1)
-Sprint 1	✔️	Shreyan	[Yocto Environment setup for Client](https://github.com/cu-ecen-aeld/final-project-shreyan-collab/issues/1)
-Sprint 2	✔️	Bala	[MPU6050 Sensor Integration](https://github.com/cu-ecen-aeld/final-project-bala9248/issues/3)
-Sprint 2	✔️	Shreyan	[Interfacing BMP280 sensor](https://github.com/cu-ecen-aeld/final-project-shreyan-collab/issues/3)
-Sprint 3	✔️	Bala	[Server Integration](https://github.com/cu-ecen-aeld/final-project-bala9248/issues/4)
-Sprint 3	✔️	Shreyan	[Full Socket Commnuication](https://github.com/cu-ecen-aeld/final-project-shreyan-collab/issues/4)
