@@ -31,8 +31,8 @@ We will use buildroot as a target build system, for both client and server board
 N/A
 
 # Source Code Organization
-Buildroot Server will be hosted [Buildroot Server](https://github.com/cu-ecen-aeld/final-project-swapnilghonge)
-Buildroot Client will be hosted [Buildrootc Client](https://github.com/cu-ecen-aeld/final-project-srki3050)
+Buildroot Server will be hosted at [Buildroot Server](https://github.com/cu-ecen-aeld/final-project-swapnilghonge)
+Buildroot Client will be hosted at [Buildroot Client](https://github.com/cu-ecen-aeld/final-project-srki3050)
 
 # Group Overview
 **Swapnil Ghonge**
