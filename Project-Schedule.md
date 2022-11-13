@@ -20,7 +20,7 @@ Target Milestone | Status | Owner | Issue Link
 -- | -- | -- | --
 
 Sprint 1 |✔️ | Swapnil | [Buildroot image running sucessfully on Rpi Board](Sprint 1 | ➕| Swapnil | [Buildroot implementation for the server model](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/1)) 
-Sprint 1 | ➕| Swapnil | [Buildroot implementation for the server model](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/1)
+Sprint 1 |➕| Swapnil | [Buildroot implementation for the server model](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/1)
 Sprint 1 |➕ | Sricharan| [Buildroot implementation for the client model.](https://github.com/cu-ecen-aeld/final-project-srki3050/issues/1)
 
 Sprint 2 | ❌   | Swapnil | [Socket server and Serial one wire interfacing of Humidity sensor and device driver](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/3)
