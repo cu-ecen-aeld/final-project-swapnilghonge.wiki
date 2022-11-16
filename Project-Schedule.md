@@ -26,7 +26,6 @@ Sprint 1 |🔴 | Sricharan| [Humidity Sensor BME280 testing with Arduino](https:
 Sprint 2 |➕ | Sricharan| [Buildroot implementation for the client model.](https://github.com/cu-ecen-aeld/final-project-srki3050/issues/1)
 Sprint 2 |➕ | Swapnil | [Buildroot implementation for the server model](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/1)
 Sprint 2 |➕ | Swapnil | [Socket Prgramming for PC](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/9)
-Sprint 2 | ❌   | Swapnil | [Socket Programming for PC](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/9)
 Sprint 2 | ❌ | Sricharan| [Socket client and I2C interfacing of Temperature sensor and device driver](https://github.com/cu-ecen-aeld/final-project-srki3050/issues/2)
 
 <!--EndFragment-->
