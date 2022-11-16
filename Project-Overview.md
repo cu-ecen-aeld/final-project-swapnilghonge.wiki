@@ -3,7 +3,8 @@
 This project aims to prototype a parameter measuring module for a battery management system to measure temperature and humidity inside a battery module thereby detecting its lifetime. The temperature is measured by TMP102 (I2C) sensor and humidity is measured by DHT11 sensor (Serial One wire Protocol). A client-server model with Raspberry PI is being utilized for this prototype communicating via Socket Communication. The server device is configured with a kernel image generated using buildroot and transmits the temperature and humidity values continuously to the client device. On the client side, the Raspberry PI is interfaced with an LCD and motor which displays an indication message. The motor speed modulates based on a threshold condition.
 
 # Block Diagram
-![AESD_project](https://user-images.githubusercontent.com/36632481/200202846-7c3f5b15-200f-4b39-b59a-a117afe9ddf9.jpg)
+![AESD_project (1)](https://user-images.githubusercontent.com/36632481/202308736-325f1a60-9f35-41a2-8f6a-b62c9e30d32b.jpg)
+
 
 # Target Build System
 We will use buildroot as a target build system, for both client and server boards.
