@@ -25,6 +25,8 @@ Sprint 1 |✔️ | Sricharan| [Arduino Testing of sensor TMP102](https://github.
 Sprint 2 |✔️  | Sricharan| [Humidity Sensor BME280 testing with Arduino](https://github.com/cu-ecen-aeld/final-project-srki3050/issues/6)
 Sprint 2 |✔️ | Sricharan| [Buildroot implementation for the client model.](https://github.com/cu-ecen-aeld/final-project-srki3050/issues/1)
 Sprint 2 |✔️ | Swapnil | [Buildroot implementation for the server model](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/1)
+Sprint 3 |➕ | Swapnil | [Added GPIO library in Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/12)
+Sprint 3 |➕ | Sricharan | [Added GPIO library in Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/12)
 Sprint 3 |➕ | Swapnil | [I2C driver for BME280](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/10)
 Sprint 3 |➕ | Sricharan | [I2C driver for TMP102 ](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/11)
 <!--EndFragment-->
