@@ -35,6 +35,7 @@ N/A
 # Source Code Organization
 Buildroot Server will be hosted at [Buildroot Server](https://github.com/cu-ecen-aeld/final-project-swapnilghonge)
 Buildroot Client will be hosted at [Buildroot Client](https://github.com/cu-ecen-aeld/final-project-srki3050)
+Application will be [here](https://github.com/swapnilghonge/AESD_swapnil_sricharan_shared)
 
 # Group Overview
 **Swapnil Ghonge**
