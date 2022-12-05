@@ -12,9 +12,7 @@ We will use buildroot as a target build system, for both client and server board
 # Hardware Platform:
 1. Raspberry PI 3 (1 each for Server and Client)
 2. TMP 102 Temperature Sensor.
-3. DHT11 Humidity Sensor.
-4. LCD Module.
-5. DC motor.
+3. BME280 Humdity Sensor
 
 # Open Source Projects
 1. [Libgiod](https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git)
