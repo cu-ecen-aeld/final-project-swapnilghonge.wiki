@@ -19,7 +19,6 @@ Please use these status icons for the status column:
 Target Milestone | Status | Owner | Issue Link
 -- | -- | -- | --
 Sprint 1 |✔️ | Swapnil | [Buildroot image running sucessfully on Rpi Board](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/7)
-Sprint 1 | 🔴 | Swapnil | [LCD testing with Arduino](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/8)
 Sprint 1 |✔️ | Sricharan| [Buildroot image running sucessfully on Rpi Board](https://github.com/cu-ecen-aeld/final-project-srki3050/issues/4)
 Sprint 1 |✔️ | Sricharan| [Arduino Testing of sensor TMP102](https://github.com/cu-ecen-aeld/final-project-srki3050/issues/5)
 Sprint 2 |✔️  | Sricharan| [Humidity Sensor BME280 testing with Arduino](https://github.com/cu-ecen-aeld/final-project-srki3050/issues/6)
