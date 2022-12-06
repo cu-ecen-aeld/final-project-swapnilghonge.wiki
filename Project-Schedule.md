@@ -28,6 +28,9 @@ Sprint 3 |✔️ | Swapnil | [Added GPIO library in Raspberry Pi](https://github
 Sprint 3 |✔️| Sricharan | [Added GPIO library in Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/12)
 Sprint 3 |✔️ | Swapnil | [I2C driver for BME280](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/10)
 Sprint 3 |✔️ | Sricharan | [I2C driver for TMP102 ](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/11)
+Sprint 3 |✔️ | Swapnil | [Integration of TMP102 and BME280 on same I2C bus](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/13)
+Sprint 3 |➕| Swapnil | [ Sending Sensor data from Server to Client via Socket Communication](https://github.com/cu-ecen-aeld/final-project-swapnilghonge/issues/14)
+
 <!--EndFragment-->
 </body>
 </html>
