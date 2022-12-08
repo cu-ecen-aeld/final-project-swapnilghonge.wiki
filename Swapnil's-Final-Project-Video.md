@@ -1,5 +1,5 @@
 # Overview
-This page provides an overview of Swapnil Ghonge's contribution to the AESD Final Project - Busbar Monitoring System.
+This page provides an overview of Swapnil Ghonge's contribution to the AESD Final Project - Battery Monitoring System.
 # Video Outline
 See [Video.](https://drive.google.com/file/d/1fXHKsINxg8w7PFukqbFalSRjBKbx8tQI/view?usp=drivesdk)
 * Interfacing BME280 Sensor over I2c Bus
